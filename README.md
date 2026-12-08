@@ -10,7 +10,7 @@ Personal portfolio website showcasing commercial UE5 gameplay work, published UE
 
 ## 🔗 Live Site & Links
 
-- **Live Site:** **[YOUR_GITHUB_PAGES_LINK_HERE]** *(e.g., https://rodwanramzi.github.io/portfolio/)*
+- **Live Site:** **https://rodwanramzi.github.io/** 
 - **itch.io Store:** [friendsbrothers.itch.io](https://friendsbrothers.itch.io/)
 - **GitHub:** [@RodwanRamzi](https://github.com/RodwanRamzi)
 
