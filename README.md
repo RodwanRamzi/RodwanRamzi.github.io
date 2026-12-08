@@ -23,6 +23,7 @@ Personal portfolio website showcasing commercial UE5 gameplay work, published UE
 - ⚙️ **Custom rendering engine** — C++20 / OpenGL 4.6, 305 FPS on Crytek Sponza (RX 580)
 - 🎬 **High-budget Blender Eevee** — GeoNodes, cinematic lighting, and AAA render studies
 - 🎥 **Short Films** — Environment and cinematic animation tests
+- 🤖 Edge-AI / ML — GGUF LoRA injection & GRPO for DeepSeek-R1-1.5B under a 6 GB RAM ceiling; DQN agent; Scikit-Learn regression pipeline
 
 ---
 
@@ -32,8 +33,10 @@ Personal portfolio website showcasing commercial UE5 gameplay work, published UE
 |-------|-------|
 | **Frontend** | HTML5, CSS3 (custom, no framework), vanilla JavaScript |
 | **Game Engines** | Unreal Engine 4 / 5, custom C++20 + OpenGL 4.6 engine |
-| **3D / Animation** | Blender (Eevee, GeoNodes, rigging, animation) |
-| **Shaders** | GLSL, UE4/UE5 Material Editor, post-process chains |
+| **Graphics & Rendering** | C++20/17/11, OpenGL 4.6, GLSL, Deferred Shading, PBR (Cook-Torrance), Cascaded Shadow Maps, ImGui |
+| **AI & Edge Inference** | Python 3.11+, PyTorch, GGUF / llama.cpp / Ollama, LoRA binary serialization, GRPO, Deep Q-Networks (DQN), Scikit-Learn |
+| **3D / Animation** | Blender (Eevee, GeoNodes, rigging, animation), glTF/GLB pipeline |
+| **Backend** | Django, Flask, FastAPI, React, SQL databases |
 | **Tools** | ImGui, glTF loader, UMG, Blueprints |
 
 ---
