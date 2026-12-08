@@ -22,7 +22,7 @@ Personal portfolio website showcasing commercial UE5 gameplay work, published UE
 - 🧩 **Published UE4/UE5 frameworks** on itch.io (True FP Horror Framework, Project Artificial War)
 - ⚙️ **Custom rendering engine** — C++20 / OpenGL 4.6, 305 FPS on Crytek Sponza (RX 580)
 - 🎬 **High-budget Blender Eevee** — GeoNodes, cinematic lighting, and AAA render studies
-- 🎥 **Short Films** — Environmental VFX and cinematic animation tests
+- 🎥 **Short Films** — Environment and cinematic animation tests
 
 ---
 
